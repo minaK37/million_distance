@@ -1,0 +1,30 @@
+[
+    {
+        "id": 100,
+        "name": "ハム蔵",
+        "name_simple": "ハム蔵",
+        "category": "AS",
+        "image": "images/100.png"
+    },
+    {
+        "id": 200,
+        "name": "チュパカブラ",
+        "name_simple": "チュパ",
+        "category": "Pr",
+        "image": "images/200.png"
+    },
+    {
+        "id": 300,
+        "name": "やみらび",
+        "name_simple": "やみらび",
+        "category": "Fa",
+        "image": "images/300.png"
+    },
+    {
+        "id": 400,
+        "name": "例の星☆スタナビくん",
+        "name_simple": "スタナビ",
+        "category": "An",
+        "image": "images/400.png"
+    }
+]
